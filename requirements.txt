@@ -1,0 +1,19 @@
+# Core scraping
+requests
+beautifulsoup4
+
+# API backend
+flask
+flask-cors
+
+# Dashboard Streamlit
+streamlit
+pandas
+openpyxl
+
+# Optional: IA résumé ou NLP
+transformers
+torch
+
+# Optional: Excel export
+xlsxwriter

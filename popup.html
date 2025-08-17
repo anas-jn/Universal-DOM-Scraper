@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Universal DOM Scraper</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🔍 Universal DOM Scraper</h1>
+    <p class="subtitle">Scraper n’importe quelle page en un clic</p>
+  </header>
+
+  <section class="mode-select">
+    <label><input type="radio" name="mode" value="auto" checked> Auto</label>
+    <label><input type="radio" name="mode" value="selectors"> Sélecteurs</label>
+    <label><input type="radio" name="mode" value="links"> Liens</label>
+  </section>
+
+  <section id="selectorsBlock" class="hidden selectors-grid">
+    <input id="selContainer" placeholder="Container CSS">
+    <input id="selTitle" placeholder="Titre CSS">
+    <input id="selLink" placeholder="Lien CSS">
+    <input id="selImage" placeholder="Image CSS">
+    <input id="selPrice" placeholder="Prix CSS">
+    <input id="selExtra" placeholder="Extra CSS">
+  </section>
+
+  <section class="options">
+    <label><input type="checkbox" id="dedupe" checked> Éliminer doublons</label>
+    <label><input type="checkbox" id="prettyJson" checked> JSON indenté</label>
+  </section>
+
+  <button id="scrapeBtn" class="btn-primary">🚀 Lancer le scrape</button>
+
+  <section class="export">
+    <button id="downloadJsonBtn">📥 JSON</button>
+    <button id="downloadCsvBtn">📥 CSV</button>
+    <button id="copyJsonBtn">📋 Copier</button>
+  </section>
+
+  <div class="meta">
+    <span id="metaCount">0 éléments</span>
+  </div>
+
+  <pre id="result" class="result-box">[]</pre>
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
